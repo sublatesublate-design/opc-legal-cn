@@ -24,8 +24,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "3b9e81d1a5e97651c83e84f4d3d143ad430153333ed72a3a860586e6bbfff662",
-      "size": 1008
+      "sha256": "1211db9c1aa86bd06a52598ab35942e541e21a81494e0812abde0327aa949b4e",
+      "size": 955
     },
     {
       "path": "LICENSE.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "manifest.yaml",
-      "sha256": "4046e362841bffc29bda3d10b30b305bde4e99aa286fc9bd1613a9f63aa8ee05",
-      "size": 1342
+      "sha256": "b58b6cf6a55b140c359362f6201d13e50bdc5604c590e8cafb251cbfde7f843f",
+      "size": 1341
     },
     {
       "path": "procedures/contracts/首个客户交易证据链.md",
@@ -277,5 +277,5 @@
   "package": "opc-legal-cn",
   "reviewed_at": "2026-07-24",
   "schema_version": "1.0",
-  "version": "11.3.1"
+  "version": "1.0.0"
 }
