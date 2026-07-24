@@ -30,6 +30,24 @@
 
 `agents/openai.yaml` 仅提供Codex/ChatGPT界面元数据，不影响其他Agent读取核心Skill。
 
+## 安装
+
+下载[最新Release](../../releases/latest)中的Skill ZIP并解压，将整个 `opc-legal-cn` 目录复制到对应位置：
+
+```text
+Codex：<项目目录>/.agents/skills/opc-legal-cn/
+OpenCode：<项目目录>/.opencode/skills/opc-legal-cn/
+Claude Code：<项目目录>/.claude/skills/opc-legal-cn/
+```
+
+安装后应当存在：
+
+```text
+<对应目录>/opc-legal-cn/SKILL.md
+```
+
+不要只复制 `SKILL.md`；`data/`、`procedures/`、`references/` 和 `scripts/` 也是Skill的一部分。OpenCode会发现 `.opencode/skills/`、`.claude/skills/` 和 `.agents/skills/` 下的Skill，并要求目录名称与 `SKILL.md` 中的名称一致；Codex与Claude Code同样将Skill作为包含 `SKILL.md` 和配套资源的完整目录使用。参见 [OpenCode Agent Skills](https://opencode.ai/docs/skills/)、[OpenAI Build skills](https://learn.chatgpt.com/docs/build-skills) 和 [Claude Code Skills](https://code.claude.com/docs/en/skills)。
+
 ## 本地校验
 
 需要Python 3.11或更高版本。
