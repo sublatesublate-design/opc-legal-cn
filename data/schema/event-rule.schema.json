@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event-rule.schema.json",
+  "title": "OPC法律事件规则",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "lifecycle_stage",
+    "business_models",
+    "trigger_event",
+    "applicable_conditions",
+    "obligation_level",
+    "required_actions",
+    "recommended_actions",
+    "deadline",
+    "responsible_role",
+    "required_documents",
+    "evidence_to_retain",
+    "legal_consequence",
+    "jurisdiction",
+    "legal_basis",
+    "source_authority",
+    "source_status",
+    "effective_from",
+    "effective_to",
+    "last_verified_at",
+    "needs_local_verification"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lifecycle_stage": {
+      "enum": [
+        "pre_incorporation",
+        "entity_selection",
+        "incorporation",
+        "post_incorporation",
+        "product_launch",
+        "commercial_operation",
+        "team_building",
+        "growth_and_financing",
+        "incident_and_dispute",
+        "suspension",
+        "sale_or_transfer",
+        "dissolution_and_liquidation",
+        "deregistration_or_bankruptcy"
+      ]
+    },
+    "business_models": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "b2b_saas",
+          "consumer_app",
+          "ai_service",
+          "content_platform",
+          "ecommerce",
+          "marketplace_platform",
+          "software_outsourcing",
+          "online_membership",
+          "creator_business",
+          "cross_border_service"
+        ]
+      }
+    },
+    "trigger_event": {
+      "type": "string",
+      "minLength": 1
+    },
+    "applicable_conditions": {
+      "$ref": "#/$defs/string_array"
+    },
+    "obligation_level": {
+      "enum": [
+        "mandatory",
+        "conditional",
+        "recommended",
+        "informational"
+      ]
+    },
+    "required_actions": {
+      "$ref": "#/$defs/string_array"
+    },
+    "recommended_actions": {
+      "$ref": "#/$defs/string_array"
+    },
+    "deadline": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "responsible_role": {
+      "type": "string",
+      "minLength": 1
+    },
+    "required_documents": {
+      "$ref": "#/$defs/string_array"
+    },
+    "evidence_to_retain": {
+      "$ref": "#/$defs/string_array"
+    },
+    "legal_consequence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "jurisdiction": {
+      "enum": [
+        "中国大陆",
+        "北京",
+        "上海",
+        "深圳",
+        "杭州"
+      ]
+    },
+    "legal_basis": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "article",
+          "proposition"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "article": {
+            "type": "string",
+            "minLength": 1
+          },
+          "proposition": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "source_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_status": {
+      "enum": [
+        "effective",
+        "amended",
+        "repealed",
+        "draft",
+        "local_practice",
+        "judicial_view"
+      ]
+    },
+    "effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "effective_to": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "last_verified_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "needs_local_verification": {
+      "type": "boolean"
+    }
+  },
+  "$defs": {
+    "string_array": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "obligation_level": {
+            "const": "mandatory"
+          }
+        },
+        "required": [
+          "obligation_level"
+        ]
+      },
+      "then": {
+        "properties": {
+          "required_actions": {
+            "minItems": 1
+          },
+          "source_status": {
+            "enum": [
+              "effective",
+              "amended"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "obligation_level": {
+            "const": "conditional"
+          }
+        },
+        "required": [
+          "obligation_level"
+        ]
+      },
+      "then": {
+        "properties": {
+          "applicable_conditions": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_status": {
+            "enum": [
+              "draft",
+              "repealed"
+            ]
+          }
+        },
+        "required": [
+          "source_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "obligation_level": {
+            "enum": [
+              "recommended",
+              "informational"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

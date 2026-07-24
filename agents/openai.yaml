@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国OPC互联网创业法律指北"
+  short_description: "从可读的OPC创业法律文章到税负测算与全生命周期个性化办理"
+  default_prompt: "使用 $opc-legal-cn 根据我的业务、城市、收入成本和阶段，判断OPC路线并给出下一步。"

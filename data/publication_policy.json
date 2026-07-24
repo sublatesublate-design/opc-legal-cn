@@ -1,0 +1,52 @@
+{
+  "schema_version": "3.0",
+  "article": {
+    "minimum_body_characters": 13500,
+    "maximum_body_characters": 16000,
+    "minimum_official_urls": 12,
+    "minimum_numbered_footnotes": 10,
+    "minimum_entrepreneur_scenarios": 3,
+    "maximum_main_body_tables": 3,
+    "footnote_heading": "## 注释与主要法律文件",
+    "required_chapter_titles": [
+      "第一章 OPC到底是不是一门生意",
+      "第二章 什么业务适合一个人做",
+      "第三章 什么时候注册，注册什么",
+      "第四章 公司成立前，先把人、钱和代码说清楚",
+      "第五章 公司、产品和交易要同时长出来",
+      "第六章 第一位客户比第一张发票重要",
+      "第七章 AI、外包和第一名员工",
+      "第八章 一人公司怎样活着，并保持独立",
+      "第九章 增加股东和融资，不只是改一张执照",
+      "第十章 停止经营也是经营的一部分"
+    ],
+    "required_terms": [
+      "OPC降低了组织成本，却把经营判断和责任集中到一个人身上",
+      "文中的创业场景由常见问题综合改写，不对应特定客户",
+      "附录一 不同主体税负的两个简化案例",
+      "注释与主要法律文件",
+      "北京",
+      "上海",
+      "深圳",
+      "杭州"
+    ],
+    "forbidden_external_article_paths": [
+      "published/reading/",
+      "published/tax/",
+      "下一篇",
+      "进入办理版"
+    ]
+  },
+  "internal_module": {
+    "minimum_body_characters": 700,
+    "minimum_procedure_body_characters": 1800
+  },
+  "official_domain_suffixes": [".gov.cn"],
+  "forbidden_reader_tokens": ["- [ ]"],
+  "forbidden_heading_patterns": [
+    "最短完成清单",
+    "必须找专业人员",
+    "风险升级",
+    "升级给专业人员"
+  ]
+}

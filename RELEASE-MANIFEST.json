@@ -1,0 +1,281 @@
+{
+  "database": {
+    "build_script": "scripts/build_db.py",
+    "first_use_behavior": "scripts/query_db.py builds the database when absent",
+    "generated_path": "data/opc_legal_cn.db",
+    "included_in_package": false,
+    "source": "data/seed.json"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "3fbf059bfa2e2c04b0aa0d8627f3cc82948785645ca0cd2bbaefa26d24adadd2",
+      "size": 111
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "5a7c17d8b257c93172e762d0443a8b4017f660ab84c755209d57514616cae8cb",
+      "size": 1058
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "0c2e7b620ccc77a27025dd812e1f042dd528a7cb1ceda2cd81dd5d579c125011",
+      "size": 168
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "5134bd7b91aef084abc66b75fa1064da4f0e7989a6a4e8cdd15eb23a91550d89",
+      "size": 870
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "32833b997dea69700996ac13c92608a4815411c04fb4297a7c54e22d25364c61",
+      "size": 1084
+    },
+    {
+      "path": "README.md",
+      "sha256": "644685a907df06ec8529c2571309e516415459458c166f9a77828e48120432d3",
+      "size": 3166
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "f0599d1d657591ee68e3fa22230a219d4568cc735042dd172b381557db93bf14",
+      "size": 9292
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "1d16bcc87a662e60567b7acbb5d9cd73c1e1fb1af7a09258f1488fc29a33b091",
+      "size": 307
+    },
+    {
+      "path": "article/中国大陆OPC互联网创业法律指北.md",
+      "sha256": "5ec95ace0234b4d1c839647e9dd56d224e355bf79216b2a0407439961cbe4b6a",
+      "size": 35301
+    },
+    {
+      "path": "assets/wechat.jpg",
+      "sha256": "ded9195d2799074ffeaaefa67fd719d605c8b6fe7c91f797ddae229ad3716159",
+      "size": 217392
+    },
+    {
+      "path": "data/opc_policy_registry.json",
+      "sha256": "6a05e6eebd0bda3bfb45ffe958045b910bd1a4814be4ce54e565dd46364b9fbd",
+      "size": 3501
+    },
+    {
+      "path": "data/publication_policy.json",
+      "sha256": "17150a7515d32a497844aaf6960f3bc5770d6fb5323c82af459cf528eb8236b6",
+      "size": 1788
+    },
+    {
+      "path": "data/schema/event-rule.schema.json",
+      "sha256": "5af9da705d20a888446de67e41ec89c13ffb56447f6415d2d931120e4d61372f",
+      "size": 5379
+    },
+    {
+      "path": "data/schema/seed.schema.json",
+      "sha256": "786426560175ab375ebe9ca4ab9066e5d5c5645fb0811aa602d8b568dc9c7b6b",
+      "size": 6941
+    },
+    {
+      "path": "data/schema/task-catalog.schema.json",
+      "sha256": "4c8ae2087c6ed86e312c82db4f7dafa94e14a3c7d0621d8caf4cf9cb29d19d04",
+      "size": 4429
+    },
+    {
+      "path": "data/seed.json",
+      "sha256": "434910301e0da5c88afe0b8963b92a9f178c8e1460a1192c4c6f35d7905382bf",
+      "size": 85532
+    },
+    {
+      "path": "data/task_catalog.json",
+      "sha256": "024a4f5151ab5d2ce279740118ca5f07c1c040e1e253a1e74b06f164b7ab6a62",
+      "size": 9427
+    },
+    {
+      "path": "manifest.yaml",
+      "sha256": "3eac25064b5f0fb8abe49c2c84a1b8ec17c6b4175e82dc963b5c2ca9c6122619",
+      "size": 1342
+    },
+    {
+      "path": "procedures/contracts/首个客户交易证据链.md",
+      "sha256": "5e08dffad0be9ec1c8cf0572794405f6c5a9dbb08aac16c36a83dba31d5344a5",
+      "size": 2469
+    },
+    {
+      "path": "procedures/employment/员工兼职外包边界.md",
+      "sha256": "12d380f17d6c13bf2afe9be23c5a69954006d589d0bd8913185e05d505674d0f",
+      "size": 2605
+    },
+    {
+      "path": "procedures/entity/北京单一股东有限公司设立.md",
+      "sha256": "485361420a76c48456d8a29dbf4989a0823b6da40e3cceff2d69cf54e6b3fa56",
+      "size": 31191
+    },
+    {
+      "path": "procedures/entity/经营主体选择与比较.md",
+      "sha256": "f9d61bc90b4ce91030a64215bddbd9229c348bf733ac72fd924c5af8adc4309b",
+      "size": 25413
+    },
+    {
+      "path": "procedures/exit/暂停出售清算注销破产.md",
+      "sha256": "8dd114d4e7fefa7b22cbd006163bd65324c784404429b6491fafbbe01f2bf9f1",
+      "size": 2633
+    },
+    {
+      "path": "procedures/financing/增加股东融资股权激励.md",
+      "sha256": "4a8536795cbd828a1b27a638ca28302dc2237b2b32f74880a927938705d43ca5",
+      "size": 2444
+    },
+    {
+      "path": "procedures/post-incorporation/成立后第一轮任务控制台.md",
+      "sha256": "a69ebb49f410a4fa2b19d59bb0bb9f3b81a6a67540bd5b288bc5c37b76df05a9",
+      "size": 9357
+    },
+    {
+      "path": "procedures/product/互联网产品上线核验.md",
+      "sha256": "7ae6ba02c9d8df66c986b9f48fa888eeed9376c935ae13fc22b233f3b9fb2e42",
+      "size": 2579
+    },
+    {
+      "path": "procedures/tax/数电发票开票能力.md",
+      "sha256": "0b99787775bea5b12fa2f8da0b0139c9ae46d8f79f5e39f2f3447d71521c0d07",
+      "size": 4923
+    },
+    {
+      "path": "procedures/tax/税务身份确认.md",
+      "sha256": "f98d06696c19950b9b8ff698a3b09080df5c29c23ce48ec42f346fa80a5c5780",
+      "size": 4857
+    },
+    {
+      "path": "procedures/tax/税负情景测算.md",
+      "sha256": "ac32874a68cbd5fc28c8daa1cca74c8c6b51755fad90f63b5d98a1844c3f6df8",
+      "size": 4274
+    },
+    {
+      "path": "procedures/tax/第一张数电发票.md",
+      "sha256": "2f422e7700dddc350ead4301a266763fb0b7c089d20e8b66c573ac94dcfd21e6",
+      "size": 5515
+    },
+    {
+      "path": "procedures/tax/第一次纳税申报.md",
+      "sha256": "0bbb59fadfcec7f428edf42c5dc7ffcd5b5eedec231cadb8df3f36e56e1e931f",
+      "size": 5940
+    },
+    {
+      "path": "procedures/tax/纳税人身份选择.md",
+      "sha256": "f29b6fecdef437f7d56a490a3bb54c8b6cfbd376629f6d9dfaf62c1358de5c5c",
+      "size": 5545
+    },
+    {
+      "path": "references/cases.md",
+      "sha256": "51dff2d21fd6efeec4f9c5ab549d4cd2a7bb5ad16ebf0f0a331a57a128ce9cd2",
+      "size": 2229
+    },
+    {
+      "path": "references/cities.md",
+      "sha256": "e96dcee75f9ad7abf4cb2ff0de33328a28fa90df7f134e32cc104354d212864f",
+      "size": 2398
+    },
+    {
+      "path": "references/entity-and-lifecycle.md",
+      "sha256": "ad9e479a81795a281379744dabd46f4d4755c54601f34eca9930ac4636ec7475",
+      "size": 2755
+    },
+    {
+      "path": "references/entrepreneur-workflow.md",
+      "sha256": "f155b39bc96c075b8aa2b2f491e14616c64e4adc8e5286e784cab081194c2fed",
+      "size": 2453
+    },
+    {
+      "path": "references/event-rules-schema.md",
+      "sha256": "e005cbd147e6403532ee2e53d34a3fe8633179916731a1d8f5bde8dc9eafc620",
+      "size": 4525
+    },
+    {
+      "path": "references/operational-writing-standard.md",
+      "sha256": "67b4e7cc8c00806b8ea232b8099d2965e5079d52fb82e7a47db4bf512f182e1f",
+      "size": 4217
+    },
+    {
+      "path": "references/source-policy.md",
+      "sha256": "8ef9dbb6337ecae30126cd1dd025ec43208037e094fac04d6894de959d59f234",
+      "size": 2607
+    },
+    {
+      "path": "references/tax.md",
+      "sha256": "80a387d76faaabf527a405d7304967e82df7cf42f95b20314eda5f0036ee91de",
+      "size": 2467
+    },
+    {
+      "path": "references/template-generation-index.md",
+      "sha256": "f61a2a54b59e8fa83d069d92d44e9f29521c23b65aeaa5126c92b0119bf297c8",
+      "size": 2932
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4046ca1e3a64f4ea791fb4fb3d8566242086ff1c8e2431e2c349e1052ffc6ba0",
+      "size": 20
+    },
+    {
+      "path": "scripts/build_db.py",
+      "sha256": "6802882caaf9ba93fac34b2a2baa73859f87d2dc35393906add6c7b92ecf1dcd",
+      "size": 8000
+    },
+    {
+      "path": "scripts/build_github_release.py",
+      "sha256": "60e57fff1278761abf44d2f956ec23764f3718e1d2fbf2fdfeb92fcc7ab46a88",
+      "size": 2494
+    },
+    {
+      "path": "scripts/build_release.py",
+      "sha256": "99965d11f9872a7f7b82533cba79f5073dcd8fbaaf1ac0707dbf9f669b95e981",
+      "size": 7126
+    },
+    {
+      "path": "scripts/calculate_tax_scenarios.py",
+      "sha256": "202fe51f86d2ba9dfc90495292d0c2b6001bcf1e96d28d112d84fc3ab55dc478",
+      "size": 6680
+    },
+    {
+      "path": "scripts/check_completeness.py",
+      "sha256": "e9ddecb794dedd2ecfc5224b717a27e7f61a62e658b23093da271825748ac014",
+      "size": 7727
+    },
+    {
+      "path": "scripts/check_guides.py",
+      "sha256": "6dbcb6d2effa7d66ab757e9d0dfcecd40f44c5cda9e2ab3cd502da9fcf37baf3",
+      "size": 15921
+    },
+    {
+      "path": "scripts/query_db.py",
+      "sha256": "7e9bf37ef6af34bf42196655d7949c8def94b6f2a6c4f8bdc8ba3d1f1b9f8fac",
+      "size": 9046
+    },
+    {
+      "path": "scripts/release_metadata.py",
+      "sha256": "c703a7ba2067a642894903825d258416556c363204ab72d6cd793d3c9ffc0b2f",
+      "size": 3340
+    },
+    {
+      "path": "scripts/validate_data.py",
+      "sha256": "56167ac561de00ab6af070dd305f2d7c2157e79193c3139cf7bb5d8891845298",
+      "size": 10664
+    },
+    {
+      "path": "scripts/validate_schemas.py",
+      "sha256": "a6cd2b6809f8d8a53340b47f7d299b84162a88a1b144fffb2cca4be570efc973",
+      "size": 2425
+    },
+    {
+      "path": "scripts/verify_release.py",
+      "sha256": "d4c998af34e0d45df8c2823bbf9b88f696a0d8ca8196676089377d8c0137a68d",
+      "size": 4020
+    }
+  ],
+  "hash_scope": "payload files excluding RELEASE-MANIFEST.json itself",
+  "package": "opc-legal-cn",
+  "reviewed_at": "2026-07-24",
+  "schema_version": "1.0",
+  "version": "11.3.0"
+}

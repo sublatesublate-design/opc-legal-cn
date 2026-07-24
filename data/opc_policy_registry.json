@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified_at": "2026-07-24",
+  "boundary": "仅记录可追溯的正式政策及其核验字段；支持事项不等于自动取得，实际申请以申报通知、平台和审核结果为准。",
+  "policies": [
+    {
+      "policy_id": "CN-BJ-2026-AI-OPC-ACTION",
+      "city": "北京",
+      "district": null,
+      "policy_name": "支持人工智能OPC创新发展行动方案（试行）",
+      "document_status": "effective",
+      "issuer": "北京市经济和信息化局",
+      "issued_at": "2026-06-18",
+      "effective_from": "2026-06-18",
+      "effective_to": null,
+      "eligible_entities": [
+        "人工智能相关OPC企业",
+        "符合后续建设指引和申报要求的OPC成长社区",
+        "符合具体赛事、平台或服务项目条件的主体"
+      ],
+      "establishment_time_requirement": "行动方案本身未给出统一成立时间门槛；按具体社区、赛事、资源包或申报通知核验",
+      "industry_requirements": [
+        "重点支持智能体开发、AIGC产品创制、大模型微调、AI行业落地应用等领域"
+      ],
+      "support_items": [
+        "开办指引、社区入驻、政策辅导和订单对接",
+        "经社区发放的Token券、算力券和数据券等资源包",
+        "融资撮合、专项路演和赛事支持"
+      ],
+      "competitive_application": true,
+      "deadline": null,
+      "official_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202606/t20260622_4710194.html",
+      "application_url": null,
+      "source_id": "beijing-opc-action-2026",
+      "last_verified_at": "2026-07-24",
+      "verification_notes": "行动方案包含多种支持对象和最高额度，具体申请条件、批次、材料、截止日期及是否先入驻社区，须等待或查找对应申报通知；不得按最高金额计入现金流。"
+    },
+    {
+      "policy_id": "CN-ZJ-HZ-2026-OPC-MEASURES",
+      "city": "杭州",
+      "district": null,
+      "policy_name": "关于支持一人公司（OPC）创新创业发展的若干举措",
+      "document_status": "effective",
+      "issuer": "杭州市市场监督管理局",
+      "issued_at": "2026-04-15",
+      "effective_from": "2026-04-15",
+      "effective_to": null,
+      "eligible_entities": [
+        "在杭州依法开展经营、符合具体措施条件的一人公司（OPC）",
+        "政策所称OPC可采用公司、个人独资企业、个体工商户等组织形式"
+      ],
+      "establishment_time_requirement": "政策总则未设置一项适用于所有支持措施的统一成立时间门槛；按具体服务或申报事项核验",
+      "industry_requirements": [
+        "侧重人工智能技术协同支持下的创新创业，具体措施另有条件时从其规定"
+      ],
+      "support_items": [
+        "登记注册和转型发展服务",
+        "知识产权、质量、标准、信用和融资相关服务",
+        "创业生态和资源对接"
+      ],
+      "competitive_application": false,
+      "deadline": null,
+      "official_url": "https://zfgb.hangzhou.gov.cn/11/104220263/t114220263044/530378.shtml",
+      "application_url": null,
+      "source_id": "hangzhou-opc-2026",
+      "last_verified_at": "2026-07-24",
+      "verification_notes": "政策包含服务性和条件触发措施，不代表所有OPC自动获得资金；涉及融资、知识产权或具体项目时，须继续核验主管部门通知和办理入口。"
+    }
+  ]
+}

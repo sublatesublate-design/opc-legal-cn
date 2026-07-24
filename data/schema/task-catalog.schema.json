@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "task-catalog.schema.json",
+  "title": "OPC内部任务目录",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "last_verified_at",
+    "public_product",
+    "ownership_rule",
+    "release_scope",
+    "allowed_jurisdictions",
+    "allowed_verification_status",
+    "allowed_source_confidence",
+    "tasks"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "last_verified_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "public_product": {
+      "type": "string",
+      "const": "article/中国大陆OPC互联网创业法律指北.md"
+    },
+    "ownership_rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowed_jurisdictions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/jurisdiction"
+      }
+    },
+    "allowed_verification_status": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/verification"
+      }
+    },
+    "allowed_source_confidence": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/confidence"
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/task"
+      }
+    }
+  },
+  "$defs": {
+    "jurisdiction": {
+      "enum": [
+        "CN",
+        "CN-BJ"
+      ]
+    },
+    "verification": {
+      "enum": [
+        "official_sources_reviewed",
+        "beijing_public_path_reviewed_not_logged_submitted",
+        "unified_system_reference_beijing_login_recheck"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "official_national",
+        "official_beijing_public",
+        "official_beijing_logged_tested",
+        "national_unified_system",
+        "other_local_reference"
+      ]
+    },
+    "lifecycle_stage": {
+      "enum": [
+        "pre_incorporation",
+        "entity_selection",
+        "incorporation",
+        "post_incorporation",
+        "product_launch",
+        "commercial_operation",
+        "team_building",
+        "growth_and_financing",
+        "incident_and_dispute",
+        "suspension",
+        "sale_or_transfer",
+        "dissolution_and_liquidation",
+        "deregistration_or_bankruptcy"
+      ]
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "task_id",
+        "title",
+        "canonical_owner",
+        "document_type",
+        "jurisdiction",
+        "lifecycle_stage",
+        "trigger",
+        "depends_on",
+        "source_confidence",
+        "status",
+        "verification_status"
+      ],
+      "properties": {
+        "task_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_owner": {
+          "type": "string",
+          "pattern": "^procedures/.+\\.md$"
+        },
+        "document_type": {
+          "enum": [
+            "decision",
+            "procedure",
+            "control_center",
+            "knowledge_module"
+          ]
+        },
+        "jurisdiction": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/jurisdiction"
+          }
+        },
+        "lifecycle_stage": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/lifecycle_stage"
+          }
+        },
+        "trigger": {
+          "type": "string",
+          "minLength": 1
+        },
+        "depends_on": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        },
+        "source_confidence": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/confidence"
+          }
+        },
+        "status": {
+          "const": "internal"
+        },
+        "verification_status": {
+          "$ref": "#/$defs/verification"
+        }
+      }
+    }
+  }
+}

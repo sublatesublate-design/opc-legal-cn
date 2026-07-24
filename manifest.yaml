@@ -1,0 +1,27 @@
+schema_version: "2.0"
+package:
+  name: "opc-legal-cn"
+  version: "11.3.0"
+  license: "MIT"
+  release_channel: "stable"
+  public_product: "一篇完整OPC互联网创业法律文章"
+  skill_scope: "主体、设立、成立后、税务、产品、合同、用工、融资和退出的内部SOP、事件规则、法源、案例与数据库"
+  out_of_scope_mode: "没有完整内部SOP时复核官方来源，并明确核验边界"
+  build_script: "scripts/build_release.py"
+  verify_script: "scripts/verify_release.py"
+  database_source: "data/seed.json"
+  database_schemas: ["data/schema/seed.schema.json", "data/schema/event-rule.schema.json", "data/schema/task-catalog.schema.json"]
+  schema_validator_dependency: "jsonschema>=4.18,<5"
+  generated_database: "data/opc_legal_cn.db"
+  generated_database_in_package: false
+  internal_release_manifest: "RELEASE-MANIFEST.json"
+reviewed_at: "2026-07-24"
+public_article_file: "article/中国大陆OPC互联网创业法律指北.md"
+public_article_title: "一个人做互联网产品：从创业想法到公司退出的法律指北"
+public_article_status: "published"
+public_article_verification: "official_sources_reviewed"
+public_article_version: "2.3"
+public_article_expected_chapters: 10
+internal_module_root: "procedures"
+archive_in_package: false
+archive_search_policy: "never_default_search"

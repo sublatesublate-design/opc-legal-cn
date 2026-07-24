@@ -1,0 +1,336 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seed.schema.json",
+  "title": "OPC法律资料库唯一事实源",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "metadata",
+    "sources",
+    "rules",
+    "cases",
+    "city_steps",
+    "event_rules"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "version",
+        "research_cutoff",
+        "jurisdiction",
+        "disclaimer",
+        "lifecycle_stages",
+        "business_models"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "research_cutoff": {
+          "type": "string",
+          "format": "date"
+        },
+        "jurisdiction": {
+          "const": "中国大陆"
+        },
+        "disclaimer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lifecycle_stages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/lifecycle_stage"
+          }
+        },
+        "business_models": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/business_model"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rule"
+      }
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/case"
+      }
+    },
+    "city_steps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/city_step"
+      }
+    },
+    "event_rules": {
+      "type": "array",
+      "items": {
+        "$ref": "event-rule.schema.json"
+      }
+    }
+  },
+  "$defs": {
+    "lifecycle_stage": {
+      "enum": [
+        "pre_incorporation",
+        "entity_selection",
+        "incorporation",
+        "post_incorporation",
+        "product_launch",
+        "commercial_operation",
+        "team_building",
+        "growth_and_financing",
+        "incident_and_dispute",
+        "suspension",
+        "sale_or_transfer",
+        "dissolution_and_liquidation",
+        "deregistration_or_bankruptcy"
+      ]
+    },
+    "business_model": {
+      "enum": [
+        "b2b_saas",
+        "consumer_app",
+        "ai_service",
+        "content_platform",
+        "ecommerce",
+        "marketplace_platform",
+        "software_outsourcing",
+        "online_membership",
+        "creator_business",
+        "cross_border_service"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "issuer",
+        "status",
+        "accessed",
+        "url",
+        "topics"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issuer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "effective",
+            "future",
+            "draft",
+            "expired",
+            "historical",
+            "case",
+            "policy",
+            "standard",
+            "article"
+          ]
+        },
+        "effective_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "expiry_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "accessed": {
+          "type": "string",
+          "format": "date"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "topics": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "topic",
+        "proposition",
+        "source_id",
+        "article",
+        "risk",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "proposition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "article": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "risk": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "court",
+        "docket",
+        "topic",
+        "holding",
+        "opc_use",
+        "source_id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "court": {
+          "type": "string",
+          "minLength": 1
+        },
+        "docket": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "holding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "opc_use": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        }
+      }
+    },
+    "city_step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "city",
+        "sequence",
+        "step",
+        "source_id"
+      ],
+      "properties": {
+        "city": {
+          "enum": [
+            "北京",
+            "上海",
+            "深圳",
+            "杭州"
+          ]
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "step": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        }
+      }
+    }
+  }
+}
