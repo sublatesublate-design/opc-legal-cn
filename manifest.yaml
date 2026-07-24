@@ -1,7 +1,7 @@
 schema_version: "2.0"
 package:
   name: "opc-legal-cn"
-  version: "11.3.0"
+  version: "11.3.1"
   license: "MIT"
   release_channel: "stable"
   public_product: "一篇完整OPC互联网创业法律文章"

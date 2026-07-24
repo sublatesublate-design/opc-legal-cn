@@ -24,8 +24,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "5134bd7b91aef084abc66b75fa1064da4f0e7989a6a4e8cdd15eb23a91550d89",
-      "size": 870
+      "sha256": "3b9e81d1a5e97651c83e84f4d3d143ad430153333ed72a3a860586e6bbfff662",
+      "size": 1008
     },
     {
       "path": "LICENSE.md",
@@ -44,8 +44,8 @@
     },
     {
       "path": "agents/openai.yaml",
-      "sha256": "1d16bcc87a662e60567b7acbb5d9cd73c1e1fb1af7a09258f1488fc29a33b091",
-      "size": 307
+      "sha256": "b9fd165b8ed505343f5442112d771c75088ee283901ad92faccf49606309400e",
+      "size": 303
     },
     {
       "path": "article/中国大陆OPC互联网创业法律指北.md",
@@ -94,7 +94,7 @@
     },
     {
       "path": "manifest.yaml",
-      "sha256": "3eac25064b5f0fb8abe49c2c84a1b8ec17c6b4175e82dc963b5c2ca9c6122619",
+      "sha256": "4046e362841bffc29bda3d10b30b305bde4e99aa286fc9bd1613a9f63aa8ee05",
       "size": 1342
     },
     {
@@ -277,5 +277,5 @@
   "package": "opc-legal-cn",
   "reviewed_at": "2026-07-24",
   "schema_version": "1.0",
-  "version": "11.3.0"
+  "version": "11.3.1"
 }
